@@ -1,0 +1,41 @@
+{
+  "name": "cv-generator",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "homepage": "https://renchester.github.io/cv-generator/",
+  "scripts": {
+    "start": "vite --open",
+    "dev": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "@react-pdf/renderer": "^4.3.1",
+    "date-fns": "^2.29.3",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^3.0.3",
+    "nanoid": "^4.0.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.27",
+    "@types/react-dom": "^18.0.10",
+    "@vitejs/plugin-react": "^3.1.0",
+    "eslint": "^8.35.0",
+    "eslint-config-airbnb": "^19.0.4",
+    "eslint-config-prettier": "^8.6.0",
+    "eslint-config-react-app": "^7.0.1",
+    "eslint-plugin-import": "^2.27.5",
+    "eslint-plugin-jsx-a11y": "^6.7.1",
+    "eslint-plugin-react": "^7.32.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "gh-pages": "^5.0.0",
+    "sass": "^1.58.3",
+    "vite": ">=4.1.5",
+    "vite-plugin-eslint": "^1.8.1"
+  }
+}
